@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5ff;
+    color: #222;
+}
+
+header {
+    background: #171746;
+    color: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+.hero {
+    background: #292966;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+button {
+    background: #7555ed;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #5033c5;
+}
+
+button:disabled {
+    background: gray;
+    cursor: not-allowed;
+}
+
+#courses, #lesson, #about {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+#lessonContent {
+    background: white;
+    padding: 35px;
+    margin-top: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+#lessonContent h2,
+#lessonContent h3 {
+    margin: 18px 0;
+}
+
+#lessonContent p {
+    line-height: 1.8;
+}
+
+#lessonContent pre {
+    background: #171746;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+}
+
+footer {
+    background: #171746;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
